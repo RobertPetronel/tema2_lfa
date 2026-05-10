@@ -1,0 +1,10 @@
+Neterminale
+S A B
+ab
+4
+S -> aA
+A -> bB
+B -> aS
+S -> b
+S
+5
